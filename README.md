@@ -18,8 +18,8 @@
 
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⸝⸝ ᶜ+ʰ ᵘˢᵘᵃˡˡʸ ᵈᵉⁿⁱᵉᵈ ᵘⁿˡᵉˢˢ ᴵ ᵏⁿᵒʷ ʸᵒᵘ, ˢᵒʳʳʸ !
  
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ 𐂯ㅤ
-[ata](https://farronhart.atabook.org/)  / [prns](https://pronouns.cc/@farronhart)
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ 𐂯ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
+[ᴀᴛᴀ](https://farronhart.atabook.org/)  / [ᴘʀᴏɴᴏᴜɴs](https://pronouns.cc/@farronhart)
 
    <img width="437" height="84" alt="17" src="https://github.com/user-attachments/assets/315555cc-e70c-452f-98d2-339bb5d65e17" />
 
