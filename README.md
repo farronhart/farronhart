@@ -20,7 +20,8 @@
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⸝⸝ ᶜ+ʰ ᵘˢᵘᵃˡˡʸ ᵈᵉⁿⁱᵉᵈ ᵘⁿˡᵉˢˢ ᴵ ᵏⁿᵒʷ ʸᵒᵘ, ˢᵒʳʳʸ !
  
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ 𐂯ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-[ᴀᴛᴀ](https://farronhart.atabook.org/)  / [ᴘʀᴏɴᴏᴜɴs](https://pronouns.cc/@farronhart)   <img width="437" height="84" alt="17" src="https://assets.dissidia.dev/webp/StampIcon/ui_StampIcon_ch_fri_005.webp " />
+[ᴀᴛᴀ](https://farronhart.atabook.org/)  / [ᴘʀᴏɴᴏᴜɴs](https://pronouns.cc/@farronhart)  <img width="256" height="256" alt="sticker_fri_005 (3)" src="https://github.com/user-attachments/assets/8bda3dd9-72ac-4c39-8302-197f1eab1d33" />
+
 
    <img width="437" height="84" alt="17" src="https://github.com/user-attachments/assets/315555cc-e70c-452f-98d2-339bb5d65e17" /> <img width="44" height="62" alt="200w" src="https://github.com/user-attachments/assets/c4b9f281-5a17-459e-be52-8aaf5edcdbae" />
 
