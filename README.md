@@ -20,7 +20,7 @@
  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ⸝⸝ ᶜ+ʰ ᵘˢᵘᵃˡˡʸ ᵈᵉⁿⁱᵉᵈ ᵘⁿˡᵉˢˢ ᴵ ᵏⁿᵒʷ ʸᵒᵘ, ˢᵒʳʳʸ !
  
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ 𐂯ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
-[ᴀᴛᴀ](https://farronhart.atabook.org/)  / [ᴘʀᴏɴᴏᴜɴs](https://pronouns.cc/@farronhart)  <img width="256" height="256" alt="sticker_fri_005 (3)" src="https://github.com/user-attachments/assets/8bda3dd9-72ac-4c39-8302-197f1eab1d33" />
+[ᴀᴛᴀ](https://farronhart.atabook.org/) │ [ᴘʀᴏɴᴏᴜɴs](https://pronouns.cc/@farronhart)  <img width="256" height="256" alt="sticker_fri_005 (3)" src="https://github.com/user-attachments/assets/8bda3dd9-72ac-4c39-8302-197f1eab1d33" />
 
 
    <img width="437" height="84" alt="17" src="https://github.com/user-attachments/assets/315555cc-e70c-452f-98d2-339bb5d65e17" /> <img width="44" height="62" alt="200w" src="https://github.com/user-attachments/assets/c4b9f281-5a17-459e-be52-8aaf5edcdbae" />
@@ -30,7 +30,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="768" height="432" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/193070b3-7fde-4d1c-88a0-c87094b5bf71" />
 
-[@ᶠᵃʳʳᵒⁿʰᵃʳᵗ : ᶦˢ ᵖᵒⁿʸᵗᵒʷⁿˢ ᴱᵛᵃⁿ ᵀᵒʷⁿˢʰᵉⁿᵈ ⁽ᶠᶦⁿᵃˡ ᶠᵃⁿᵗᵃˢʸ ⱽᴵᴵ⁾ ᵎ ݁ ˖Ი𐑼⋆](https://github.com/bunny-town)
+[@ᶠᵃʳʳᵒⁿʰᵃʳᵗ : ᶦˢ ᵖᵒⁿʸᵗᵒʷⁿˢ ᴱᵛᵃⁿ ᵀᵒʷⁿˢʰᵉⁿᵈ ⁽ᶠᶦⁿᵃˡ ᶠᵃⁿᵗᵃˢʸ ⱽᴵᴵ⁾ ᵎ ݁ ˖Ი𐑼⋆](https://github.com/bunny-town) ┊┊ [@ᶠᵃʳʳᵒⁿʰᵃʳᵗ ᶦˢ ᵖᵒⁿʸ ᵗᵒʷⁿ'ˢ ᴱⱽᴬᴺ ᵀᴼᵂᴺˢᴴᴱᴺᴰ ⁽ᶠᴵᴺᴬᴸ ᶠᴬᴺᵀᴬˢʸ ⱽᴵᴵ⁾ ᵎᵎ](https://github.com/pony-town-nominations)
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
