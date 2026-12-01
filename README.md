@@ -30,6 +30,8 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img width="768" height="432" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/193070b3-7fde-4d1c-88a0-c87094b5bf71" />
 
+[@farronhart : is ponytowns Evan Townsend (Final Fantasy VII) ! ݁ ˖Ი𐑼⋆](https://github.com/bunny-town)
+
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 
