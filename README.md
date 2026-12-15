@@ -32,7 +32,7 @@
 
 
 
-<img src="https://media1.tenor.com/m/IyqwzmRuHJkAAAAC/ff2-frioniel.gif" alt="a video game character is holding a sword and a bow"/><img width="260" height="150" alt="image" src="https://github.com/user-attachments/assets/c59af7b6-5868-481a-b9af-42bacb53ee8f" />
+<img width="260" height="150" alt="image" src="https://media1.tenor.com/m/IyqwzmRuHJkAAAAC/ff2-frioniel.gif" alt="a video game character is holding a sword and a bow"/>
 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
